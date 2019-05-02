@@ -1,0 +1,1 @@
+These are the blocks that are currently in Hopscotch. This includes visible and hidden blocks.
