@@ -20,17 +20,17 @@
 ### ID:
 #### 24
 ### Parameter ID:
-#### (unknown)
+#### 42
 ## ChangeX
 ### ID:
 #### 27
 ### Parameter ID:
-#### (unknown)
+#### 42
 ## ChangeY
 ### ID:
 #### 28
 ### Parameter ID:
-#### (unknown)
+#### 42
 ## Scale
 ### ID:
 #### 29
@@ -45,19 +45,26 @@
 ### ID:
 #### 31
 ### Parameter ID:
-#### (unknown)
+#### 42
 ## StrokeColor
 ### ID:
 #### 32
 ### Parameter ID:
-#### (unknown)
+#### 42
 ## ChangeCostume
 ### ID:
 #### 33
 ### Parameter ID:
-#### (unknown)
+#### 42
 ## Destroy
 ### ID:
 #### 55
 ### Parameter ID:
-#### (unknown)
+#### (none)
+## Change Scene
+### ID:
+#### 125
+### Parameter ID:
+#### 42
+### Default Parameter:
+#### 1 (int)
