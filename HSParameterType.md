@@ -1,34 +1,35 @@
-# This is a documentation for HSParameterTypes. (Credit goes to Petrichor on Hopscotch for creating a complete list of HSParameterTypes)
+# This is a documentation for HSParameterTypes.
+### (Credit goes to Petrichor on Hopscotch for creating a complete list of HSParameterTypes)
 ## In this page, I will cover all of the parameter types a block could possibly have.
 
 # Parameter List
-## Default
+## Default *(can be used as an "Integer" or a "Variable")*
 * ### ID: 42
-## LineWidth
+## LineWidth(?)
 * ### ID: 43
-## LineColor
+## LineColor(?)
 * ### ID: 44
-## RandomLow
+## RandomLow(?)
 * ### ID: 45
-## RandomHigh
+## RandomHigh(?)
 * ### ID: 46
-## Variable
+## Variable([Variable Name]?)
 * ### ID: 47
-## VariableValue
+## VariableValue(?)
 * ### ID: 48
-## Conditional
+## Conditional(?) *Note From Tehc: This probably has something to do with math.*
 * ### ID: 49
-## HSObject
+## HSObject([Object Name]?)
 * ### ID: 50
-## Sound
+## Sound([Sound Name]?)
 * ### ID: 51
-## Event
+## Event ([Event Name] *e.g. Game Starts*)
 * ### ID: 52
-## SetText
+## SetText(?) *Note From Tehc: I think this is an interesting HSParameterType. I'll look into it soon.*
 * ### ID: 53
-## Object
+## Object (Object)
 * ### ID: 54
-## TextOnly
+## TextOnly(?)
 * ### ID: 55
-## Scene
+## Scene (Scene [Scene ID] *e.g. Scene 1*)
 * ### ID: 56
