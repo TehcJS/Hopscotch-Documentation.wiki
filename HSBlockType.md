@@ -38,7 +38,7 @@
 ## ChangeScene (Change Scene)
 * ### ID: 125
 * ### Parameter ID: 56
-* ### Default Parameter: 1 *(int)*
+* ### Default Parameter: "Scene 1" *(string)*
 * ### Parameter Key: "to" *(string)*
 
 # Custom Objects
