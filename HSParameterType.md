@@ -5,31 +5,46 @@
 # Parameter List
 ## Default *(can be used as an "Integer" or a "Variable")*
 * ### ID: 42
+***
 ## LineWidth(?)
 * ### ID: 43
+***
 ## LineColor(?)
 * ### ID: 44
+***
 ## RandomLow(?)
 * ### ID: 45
+***
 ## RandomHigh(?)
 * ### ID: 46
+***
 ## Variable([Variable Name]?)
 * ### ID: 47
+***
 ## VariableValue(?)
 * ### ID: 48
+***
 ## Conditional(?) *Note From Tehc: This probably has something to do with math.*
 * ### ID: 49
+***
 ## HSObject([Object Name]?)
 * ### ID: 50
+***
 ## Sound([Sound Name]?)
 * ### ID: 51
+***
 ## Event ([Event Name] *e.g. Game Starts*)
 * ### ID: 52
+***
 ## SetText(?) *Note From Tehc: I think this is an interesting HSParameterType. I'll look into it soon.*
 * ### ID: 53
+***
 ## Object (Object)
 * ### ID: 54
+***
 ## TextOnly(?)
 * ### ID: 55
+***
 ## Scene (Scene [Scene ID] *e.g. Scene 1*)
 * ### ID: 56
+***
