@@ -72,10 +72,10 @@
 ***
 * ### ID: 38
 ***
-## SetHeading(?) *Let me know if you figure this one out.*
+## SetHeading(?) *Let me know if you figure this one out.* *Edit: This might have something to do with hopscotch_metadata.sqlite located in the hopscotch_metadata folder. Also, I'll look into this today.*
 ***
 * ### ID: 39
-* ### Parameter ID: (42? Or 50? Or 53?)
+* ### Parameter ID: (?)
 ***
 ## SetText (Set Text)
 ***
@@ -117,18 +117,13 @@
 * ### ID: 46
 * ### Parameter ID: 42
 ***
-## Destroy(Destroy Object?)
+## Destroy (Destroy Self) *Note: The block "description" tag doesn't appear, so use the "parameter.key" tag to show the name. Also set the parameter id to 55.*
 * ### ID: 55
-* ### Parameter ID: 50 *This may not work. I have not tested this yet, but it's worth a shot. Let me know if it works. You can contact me on the [forums](https://forum.gethopscotch.com/t/hopscotch-modding/51696).*
+* ### Parameter Key: "Destroy Self"
 ***
 ## ChangeScene (Change Scene)
 * ### ID: 125
 * ### Parameter ID: 56
 * ### Default Parameter: *"Scene 1"*
 * ### Parameter Key: *"to"*
-***
-
-# Custom HSBlockTypes
-## DestroySelf (Destroy Self)
-* ### ID: 55
 ***
