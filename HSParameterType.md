@@ -42,7 +42,7 @@
 ## Object (Object)
 * ### ID: 54
 ***
-## TextOnly(?)
+## TextOnly(?) *Note From Tehc: This HSParameterType's ID is the "Destroy Block"'s ID as well. Hmm...*
 * ### ID: 55
 ***
 ## Scene (Scene [Scene ID] *e.g. Scene 1*)
