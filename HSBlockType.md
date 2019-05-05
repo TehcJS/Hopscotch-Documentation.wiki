@@ -57,7 +57,7 @@
 * ### Parameter ID: 42
 * ### Default Parameter: 500
 ***
-## SetOpacity (Set Invisibility)
+## SetOpacity (Set Invisibility?) *Is this a duplicate of SetInvisibility(ID: 47)?*
 ***
 * ### ID: 36
 * ### Parameter ID: 42
@@ -87,7 +87,7 @@
 ***
 * ### ID: 41
 * ### Parameter ID: 42
-* ### Default Parameter: 200?
+* ### Default Parameter: (200?)
 * ### Parameter Key: *"to"*
 ***
 ## SendToBack (Send To Back)
@@ -97,6 +97,25 @@
 ## BringToFront (Bring To Front)
 ***
 * ### ID: 43
+***
+## ChangeVariable (Increase?)
+***
+* ### ID: 44
+* ### Parameter ID: 48
+* ### Default Parameter: 1
+* ### Parameter Key: *"by"*
+***
+## SetVariable (Set?)
+***
+* ### ID: 45
+* ### Parmeter ID: 48
+* ### Default Parameter: 1
+* ### Parameter Key: *"to"*
+***
+## MoveWidthTrail(?)
+***
+* ### ID: 46
+* ### Parameter ID: 42
 ***
 ## Destroy(Destroy Object?)
 * ### ID: 55
