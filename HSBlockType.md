@@ -100,7 +100,7 @@
 ***
 ## Destroy(Destroy Object?)
 * ### ID: 55
-* ### Parameter ID: 50 (HSObject) *This may not work. I have not tested this yet, but it's worth a shot. Let me know if it works. You can contact me on the [forums](https://forum.gethopscotch.com/t/hopscotch-modding/51696).*
+* ### Parameter ID: 50 *This may not work. I have not tested this yet, but it's worth a shot. Let me know if it works. You can contact me on the [forums](https://forum.gethopscotch.com/t/hopscotch-modding/51696).*
 ***
 ## ChangeScene (Change Scene)
 * ### ID: 125
