@@ -36,13 +36,13 @@
 ## Event ([Event Name] *e.g. Game Starts*)
 * ### ID: 52
 ***
-## SetText(?) *Note From Tehc: I think this is an interesting HSParameterType. I'll look into it soon.*
+## SetText(?) *I think this is an interesting HSParameterType. I'll look into it soon.*
 * ### ID: 53
 ***
 ## Object (Object)
 * ### ID: 54
 ***
-## TextOnly(?) *Note From Tehc: This HSParameterType's ID is the "Destroy Block"'s ID as well. Hmm...*
+## TextOnly(?)
 * ### ID: 55
 ***
 ## Scene (Scene [Scene ID] *e.g. Scene 1*)
